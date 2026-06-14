@@ -1,0 +1,14 @@
+{
+  "autoship": [
+    {
+      "item": "Purina Pro Plan Adult Large Breed",
+      "frequency": "Every 6 weeks",
+      "next_ship": "2026-07-26"
+    },
+    {
+      "item": "Greenies Dental Treats Large",
+      "frequency": "Every 8 weeks",
+      "next_ship": "2026-08-03"
+    }
+  ]
+}

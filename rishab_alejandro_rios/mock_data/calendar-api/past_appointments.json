@@ -1,0 +1,14 @@
+{
+  "appointments": [
+    {
+      "title": "Dermatology \u2014 Dr. Okonkwo",
+      "date": "2026-05-08",
+      "notes": "Reviewed plaque progress. Continued calcipotriene. Follow-up in 3 months."
+    },
+    {
+      "title": "Dermatology \u2014 Dr. Okonkwo",
+      "date": "2026-02-12",
+      "notes": "Severe January flare. Started betamethasone dipropionate. Photos taken."
+    }
+  ]
+}

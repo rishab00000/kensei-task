@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "sleep_score": 45,
+    "status": "poor",
+    "stress_indicator": "high"
+  },
+  "data": [
+    {
+      "date": "2026-06-10",
+      "sleep_score": 48,
+      "hours": 5.1,
+      "deep_sleep_min": 28,
+      "rem_min": 40
+    },
+    {
+      "date": "2026-06-11",
+      "sleep_score": 42,
+      "hours": 4.6,
+      "deep_sleep_min": 20,
+      "rem_min": 30
+    },
+    {
+      "date": "2026-06-12",
+      "sleep_score": 45,
+      "hours": 4.9,
+      "deep_sleep_min": 24,
+      "rem_min": 35
+    }
+  ]
+}

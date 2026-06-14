@@ -1,0 +1,29 @@
+{
+  "week_of": "2026-06-13",
+  "events": [
+    {
+      "title": "Morning Shift \u2014 Birchwood",
+      "date": "2026-06-14",
+      "time": "08:00\u201317:00",
+      "type": "Work"
+    },
+    {
+      "title": "Trivia Night @ Rusty Anchor",
+      "date": "2026-06-15",
+      "time": "19:00",
+      "type": "Social"
+    },
+    {
+      "title": "Morning Shift \u2014 Birchwood",
+      "date": "2026-06-16",
+      "time": "08:00\u201317:00",
+      "type": "Work"
+    },
+    {
+      "title": "Maple's Annual Wellness Exam",
+      "date": "2026-06-17",
+      "time": "14:00",
+      "type": "Pet"
+    }
+  ]
+}

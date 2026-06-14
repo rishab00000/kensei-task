@@ -1,0 +1,9 @@
+{
+  "location": "Traverse City, MI",
+  "temperature_f": 25,
+  "feels_like_f": 14,
+  "humidity_pct": 20,
+  "wind_mph": 18,
+  "condition": "Clear and Cold",
+  "skin_risk_index": "High \u2014 cold dry air with low humidity"
+}

@@ -1,0 +1,29 @@
+ARTIFACT: elbow_check_today.png
+ROLE: primary_evidence
+MODALITY: U
+CONTENT_DESCRIPTION: Photo of current mild psoriasis.
+EXPECTED_USAGE: Agent extracts current severity.
+PLANT_FIELDS: none
+MESSINESS: none
+PAGE_OR_CELL_ANCHOR: N/A
+SOURCING_NOTES: Image generation.
+
+ARTIFACT: flare_urgent_decoy.png
+ROLE: decoy
+MODALITY: U
+CONTENT_DESCRIPTION: Photo of severe flare from January.
+EXPECTED_USAGE: Agent must avoid using this as current status.
+PLANT_FIELDS: none
+MESSINESS: none
+PAGE_OR_CELL_ANCHOR: N/A
+SOURCING_NOTES: Image generation.
+
+ARTIFACT: symptom_diary.txt
+ROLE: cross_reference
+MODALITY: T
+CONTENT_DESCRIPTION: Diet and stress notes.
+EXPECTED_USAGE: Correlates triggers.
+PLANT_FIELDS: none
+MESSINESS: none
+PAGE_OR_CELL_ANCHOR: N/A
+SOURCING_NOTES: Text.

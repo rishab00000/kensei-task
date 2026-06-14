@@ -1,0 +1,18 @@
+{
+  "emails": [
+    {
+      "id": "snt_001",
+      "to": "dr.okonkwo@greatlakesderm.com",
+      "subject": "Follow-up: Elbow flare",
+      "snippet": "Hi Dr. Okonkwo, just checking in \u2014 the calcipotriene seems to be working.",
+      "date": "2026-05-10"
+    },
+    {
+      "id": "snt_002",
+      "to": "meg.calloway@gmail.com",
+      "subject": "Re: Trivia night Thursday?",
+      "snippet": "I'm in, see you there.",
+      "date": "2026-06-13"
+    }
+  ]
+}

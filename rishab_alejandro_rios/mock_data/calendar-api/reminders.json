@@ -1,0 +1,14 @@
+{
+  "reminders": [
+    {
+      "title": "Apply calcipotriene",
+      "recurrence": "Daily",
+      "time": "21:00"
+    },
+    {
+      "title": "Chewy autoship review",
+      "recurrence": "Monthly",
+      "time": "09:00"
+    }
+  ]
+}

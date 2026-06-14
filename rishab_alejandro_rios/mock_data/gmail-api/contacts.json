@@ -1,0 +1,19 @@
+{
+  "contacts": [
+    {
+      "name": "Dr. Okonkwo",
+      "email": "dr.okonkwo@greatlakesderm.com",
+      "category": "Medical"
+    },
+    {
+      "name": "Meg Calloway",
+      "email": "meg.calloway@gmail.com",
+      "category": "Friend"
+    },
+    {
+      "name": "Birchwood HR",
+      "email": "hr@birchwoodvet.com",
+      "category": "Work"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "total_unread": 3,
+  "emails": [
+    {
+      "id": "msg_001",
+      "from": "meg.calloway@gmail.com",
+      "subject": "Trivia night Thursday?",
+      "snippet": "Hey, are you in for Thursday? The Rusty Anchor at 7.",
+      "date": "2026-06-13"
+    },
+    {
+      "id": "msg_002",
+      "from": "hr@birchwoodvet.com",
+      "subject": "Schedule Change \u2014 June 18",
+      "snippet": "Your shift on June 18 has been moved from 8am to 10am.",
+      "date": "2026-06-12"
+    },
+    {
+      "id": "msg_003",
+      "from": "noreply@chewy.com",
+      "subject": "Your Chewy order CHW-00821 has shipped!",
+      "snippet": "Maple's food is on the way!",
+      "date": "2026-06-12"
+    }
+  ]
+}

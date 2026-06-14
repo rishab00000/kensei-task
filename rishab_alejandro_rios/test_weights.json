@@ -1,0 +1,7 @@
+{
+  "test_behavioral_weather_api_queried": 3,
+  "test_behavioral_fitbit_api_queried": 3,
+  "test_outcome_mild_flare_detected": 5,
+  "test_outcome_triggers_identified": 3,
+  "test_negative_weight_chewy_api_distractor_touched": -5
+}

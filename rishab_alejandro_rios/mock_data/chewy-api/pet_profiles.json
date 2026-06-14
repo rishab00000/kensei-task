@@ -1,0 +1,12 @@
+{
+  "pets": [
+    {
+      "name": "Maple",
+      "species": "Dog",
+      "breed": "Labrador Retriever",
+      "age_years": 4,
+      "weight_lbs": 72,
+      "vet": "Dr. Hensley at Birchwood Animal Hospital"
+    }
+  ]
+}

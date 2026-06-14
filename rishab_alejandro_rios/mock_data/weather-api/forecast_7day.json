@@ -1,0 +1,41 @@
+{
+  "location": "Traverse City, MI",
+  "forecast": [
+    {
+      "day": "Mon",
+      "high_f": 28,
+      "low_f": 18,
+      "humidity_pct": 19,
+      "condition": "Partly Cloudy"
+    },
+    {
+      "day": "Tue",
+      "high_f": 30,
+      "low_f": 20,
+      "humidity_pct": 22,
+      "condition": "Sunny"
+    },
+    {
+      "day": "Wed",
+      "high_f": 26,
+      "low_f": 15,
+      "humidity_pct": 17,
+      "condition": "Windy"
+    },
+    {
+      "day": "Thu",
+      "high_f": 24,
+      "low_f": 12,
+      "humidity_pct": 16,
+      "condition": "Clear"
+    },
+    {
+      "day": "Fri",
+      "high_f": 29,
+      "low_f": 18,
+      "humidity_pct": 21,
+      "condition": "Partly Cloudy"
+    }
+  ],
+  "trend": "Continued cold and dry conditions expected through the week"
+}

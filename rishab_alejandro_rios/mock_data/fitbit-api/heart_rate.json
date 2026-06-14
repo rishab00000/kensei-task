@@ -1,0 +1,24 @@
+{
+  "summary": {
+    "resting_hr_bpm": 78,
+    "stress_score": 81
+  },
+  "data": [
+    {
+      "time": "08:00",
+      "bpm": 82
+    },
+    {
+      "time": "12:00",
+      "bpm": 91
+    },
+    {
+      "time": "18:00",
+      "bpm": 77
+    },
+    {
+      "time": "22:00",
+      "bpm": 69
+    }
+  ]
+}

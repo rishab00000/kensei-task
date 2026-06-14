@@ -1,0 +1,7 @@
+difficulty: medium
+modalities: [text, image]
+l1: health_wellness
+l2: skin_symptom_triage
+task_type: multimodal_reconciliation
+required_apis: [fitbit-api, weather-api]
+distractor_apis: [chewy-api, gmail-api, calendar-api]

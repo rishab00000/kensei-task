@@ -1,0 +1,3 @@
+Birchwood Animal Hospital SOP - Equipment Maintenance
+
+The Idexx Lasercyte must be calibrated every Monday morning. Run the QC checks and log the results in the maintenance binder. If the optical sensors flag an error, reboot the system and run a cleaning cycle before calling support. The centrifuge should be balanced daily.
